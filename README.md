@@ -35,9 +35,12 @@
    * Explain why it's essential for new engineers (in your own words)
 
 **Answer:** 
-*TYPE_YOUR_ANSWER_HERE*
+ 1 is a grep so grep is a function that searches for specific words or text patterns inside files.
+ and it essential beacuse As a new engineer you will deal with thousands of lines of code or long error logs Instead of opening every single file to find where a specific variable or error is grep finds it instantly It saves a massive amount of time when debugging.
+2 is a chmod so it changes the access permissions of files or directories (read, write, execute)
+it essential beacuse When we write bash scripts, they often can't be run right away We have to use chmod +x to make them executable Understanding file permissions is also a fundamental skill for managing server security and working with Linux operating systems in the future.
 
 2. After one and a half years in the ISNE program, what advice would you give to prospective ISNE students? (Minimum 50 words)
 
 **Answer:** 
-*TYPE_YOUR_ANSWER_HERE*
+My recommendation is that this field of study is suitable for anyone interested, as it provides a good foundation in coding. However, it requires a higher level of English listening comprehension. But if you graduate from this program, you will definitely be more capable than others. You'll gain both language skills and teamwork abilities, and you can choose a career path based on your interests, such as cybersecurity.
